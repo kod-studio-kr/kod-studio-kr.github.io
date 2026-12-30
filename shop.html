@@ -202,6 +202,50 @@
   .foot p{margin:0 0 6px}
   .foot .ai{margin-top:10px;font-family:var(--serif);font-style:italic;color:#8a7b66}
 
+  /* Seollal 2027 top ribbon — auto-hides after Sunday, February 7, 2027 */
+  .seollal{
+    position:relative;margin:0;padding:9px 14px 10px;text-align:center;color:#f7edd9;
+    background:
+      radial-gradient(120% 190% at 50% -55%,rgba(207,90,30,.42),transparent 62%),
+      repeating-linear-gradient(92deg,rgba(255,244,224,.026) 0 2px,transparent 2px 7px),
+      linear-gradient(180deg,#2a2218,#1c1610);
+    border-bottom:1px solid rgba(185,134,59,.62);
+    box-shadow:inset 0 1px 0 rgba(255,240,214,.06);
+  }
+  .seollal[hidden]{display:none !important}
+  .seollal-date{
+    margin:0;display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;
+    font-family:var(--serif);font-size:11.5px;font-weight:700;line-height:1.3;letter-spacing:.15em;
+    text-transform:uppercase;color:#f9f0de;
+  }
+  .seollal-d{
+    display:inline-flex;align-items:center;height:18px;padding:0 7px;border-radius:999px;
+    background:var(--orange);color:#fff9ef;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,system-ui,sans-serif;
+    font-size:9px;font-weight:800;letter-spacing:.05em;text-transform:none;font-variant-numeric:tabular-nums;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 1px 3px rgba(0,0,0,.25);
+  }
+  .seollal-d[hidden]{display:none}
+  .seollal-line{
+    margin:4px 0 0;display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:2px 8px;
+    font-size:11px;line-height:1.45;letter-spacing:.005em;color:#cfc0a8;
+  }
+  .seollal-lead{white-space:nowrap}
+  .seollal-links{display:inline-flex;align-items:baseline;gap:7px;white-space:nowrap}
+  .seollal-links a{
+    color:#ffe9cd;font-weight:800;text-decoration:underline;text-decoration-color:rgba(226,124,62,.92);
+    text-decoration-thickness:1px;text-underline-offset:2.5px;transition:color .15s ease;
+  }
+  .seollal-links a:hover{color:#fffaf0;text-decoration-color:#e8834a}
+  .seollal-sep{color:#8d7659;font-weight:600}
+  @media (max-width:479px){
+    .seollal{padding:8px 10px 9px}
+    .seollal-line{font-size:10px;gap:1px 5px}
+    .seollal-links{gap:6px}
+  }
+  @media (max-width:359px){
+    .seollal-date{font-size:10.5px;letter-spacing:.1em}
+  }
+
   @media (min-width:481px){
     .page{margin-top:24px;margin-bottom:24px;min-height:calc(100vh - 48px);border-radius:22px}
     .page::before{border-radius:22px 22px 0 0}
@@ -220,6 +264,12 @@
 </head>
 <body>
 <div class="page">
+
+  <!-- Seollal 2027 ribbon · auto-hides after Sunday, February 7, 2027 -->
+  <aside class="seollal" id="seollalBanner" aria-label="Seollal 2027 — Sunday, February 7">
+    <p class="seollal-date"><span>Seollal 2027 · Sunday, February 7</span><span class="seollal-d" id="seollalD" hidden></span></p>
+    <p class="seollal-line"><span class="seollal-lead">Year of the Sheep gifts &amp; illustrated guides —</span> <span class="seollal-links"><a href="#digital-books">Digital Books →</a><span class="seollal-sep" aria-hidden="true">·</span><a href="https://kod-studio-kr.github.io/zodiac.html#gift" target="_blank" rel="noopener">12 Zodiac Guide →</a></span></p>
+  </aside>
 
   <section class="hero">
     <p class="masthead">
@@ -1888,5 +1938,16 @@
   </footer>
 
 </div>
+<script>
+/* Seollal 2027 ribbon — live D-day badge; hides the ribbon after Sunday, February 7, 2027 */
+(function(){
+  var b=document.getElementById('seollalBanner'); if(!b) return;
+  var d=document.getElementById('seollalD');
+  var now=new Date(); var today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  var n=Math.round((new Date(2027,1,7)-today)/86400000);
+  if(n<0){ b.hidden=true; return; }
+  if(d){ d.textContent=n===0?'Today!':'D-'+n; d.hidden=false; }
+})();
+</script>
 </body>
 </html>
