@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ddosil-fnb.github.io/sitemap.xml
+Sitemap: https://kod-studio-kr.github.io/sitemap.xml
