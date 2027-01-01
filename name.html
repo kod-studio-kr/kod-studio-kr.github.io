@@ -709,6 +709,101 @@
       margin: 0;
     }
 
+    /* Seollal 2027 free printable CTA */
+    .seollal-cta {
+      margin-top: 34px;
+      padding: 22px 20px;
+      border: 1px solid rgba(194, 59, 43, 0.28);
+      border-radius: 4px;
+      background: linear-gradient(180deg, rgba(194, 59, 43, 0.06), rgba(252, 249, 244, 0.92) 72%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      text-align: center;
+    }
+
+    .seollal-cta[hidden] {
+      display: none;
+    }
+
+    .seollal-cta-eyebrow {
+      margin: 0;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--vermilion-deep);
+    }
+
+    .seollal-cta h2 {
+      margin: 6px 0 0;
+      font-family: var(--font-display);
+      font-size: 25px;
+      font-weight: 600;
+      letter-spacing: -0.005em;
+      line-height: 1.16;
+      color: var(--ink);
+    }
+
+    .seollal-cta h2 .kr {
+      font-family: "Yeon Sung", serif;
+      font-weight: 400;
+      font-size: 0.78em;
+      color: var(--vermilion);
+      margin-left: 6px;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .seollal-cta-text {
+      margin: 8px auto 0;
+      max-width: 50ch;
+      font-size: 12.5px;
+      line-height: 1.62;
+      color: var(--ink-secondary);
+    }
+
+    .seollal-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      width: 100%;
+      min-height: 48px;
+      padding: 0 24px;
+      border: 1px solid var(--vermilion);
+      border-radius: 3px;
+      background: var(--vermilion);
+      color: #f4efe6;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .seollal-cta-btn:hover {
+      background: var(--vermilion-deep);
+      border-color: var(--vermilion-deep);
+    }
+
+    @media (min-width: 760px) {
+      .seollal-cta {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 32px;
+        padding: 24px 30px;
+        text-align: left;
+      }
+      .seollal-cta-copy { flex: 1 1 auto; }
+      .seollal-cta-btn {
+        flex: 0 0 auto;
+        width: auto;
+      }
+    }
+
     /* Toast */
     .toast {
       position: fixed;
@@ -992,6 +1087,15 @@
         </div>
       </section>
     </main>
+
+    <aside class="seollal-cta" id="seollalCta" aria-labelledby="seollalCtaTitle">
+      <div class="seollal-cta-copy">
+        <p class="seollal-cta-eyebrow">Seollal 2027 · Free printable</p>
+        <h2 id="seollalCtaTitle">Free 2027 Sebaetdon Envelope <span class="kr">세뱃돈 봉투</span></h2>
+        <p class="seollal-cta-text">A single-page Year of the Sheep gift-money envelope to print at home — A4 or US Letter at 100% scale. Free to download for Seollal on Sunday, 7 February 2027.</p>
+      </div>
+      <a class="seollal-cta-btn" href="https://kodstudio.itch.io/2027-seollal-sebaetdon-envelope-printable" target="_blank" rel="noopener noreferrer">Download the free envelope <span aria-hidden="true">↗</span></a>
+    </aside>
 
     <footer class="footer">
       <div class="footer-links">
@@ -2182,6 +2286,16 @@
         fontStatus.textContent = "Atelier fonts ready · Live preview";
         refreshPreview(false);
       });
+    })();
+  </script>
+  <script>
+    /* Seollal 2027 CTA — hides once Seollal (Sunday, 7 February 2027) has passed */
+    (() => {
+      const banner = document.getElementById('seollalCta');
+      if (!banner) return;
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      if (Math.round((new Date(2027, 1, 7) - today) / 86400000) < 0) banner.hidden = true;
     })();
   </script>
 </body>

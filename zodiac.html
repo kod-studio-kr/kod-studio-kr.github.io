@@ -168,6 +168,14 @@
   .gift.horse .gift-art,.gift.snake .gift-art,.gift.dragon .gift-art,.gift.rabbit .gift-art,.gift.ox .gift-art,.gift.rat .gift-art,.gift.pig .gift-art,.gift.dog .gift-art,.gift.rooster .gift-art,.gift.monkey .gift-art{width:132px;margin:0 auto 6px}
   .gift.horse .gift-art img,.gift.snake .gift-art img,.gift.dragon .gift-art img,.gift.rabbit .gift-art img,.gift.ox .gift-art img,.gift.rat .gift-art img,.gift.pig .gift-art img,.gift.dog .gift-art img,.gift.rooster .gift-art img,.gift.monkey .gift-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 10px rgba(62,54,46,.11))}
 
+  /* Seollal 2027 free printable CTA */
+  .seollal-cta{margin-top:16px;padding:18px 18px 16px;border-radius:24px;background:linear-gradient(180deg,#F8EFE3 0%,#FBF6EC 58%,var(--card) 100%);border:1px solid rgba(193,122,90,.38);box-shadow:0 8px 24px rgba(72,54,30,.07);text-align:center}
+  .seollal-cta .eyebrow{color:var(--terra-d)}
+  .seollal-cta h3{margin:8px 0 0;font-family:var(--serif);font-size:25px;font-weight:600;line-height:1.14;letter-spacing:-.005em;color:var(--ink)}
+  .seollal-cta h3 .kr{display:block;margin-top:3px;font-family:var(--kr);font-size:14px;font-weight:600;letter-spacing:.14em;color:var(--ink2)}
+  .seollal-cta .copy{margin:9px auto 0;max-width:330px;font-size:12px;line-height:1.64;color:var(--ink2)}
+  .seollal-cta .btn{margin-top:14px}
+
   /* guide */
   .guide{margin-top:20px;padding:0 16px}
   .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 2px 8px;padding-top:16px;border-top:1px solid var(--line)}
@@ -449,6 +457,13 @@
         </div>
       </div>
     </article>
+
+    <aside class="seollal-cta" id="seollalCta" aria-labelledby="seollalCtaT">
+      <p class="eyebrow">Seollal 2027 · Free printable</p>
+      <h3 id="seollalCtaT">Free 2027 Sebaetdon Envelope<span class="kr">세뱃돈 봉투</span></h3>
+      <p class="copy">A single-page Year of the Sheep gift-money envelope to print at home — A4 or US Letter at 100% scale. Free to download. Seollal falls on Sunday, 7 February 2027.</p>
+      <a class="btn terra" href="https://kodstudio.itch.io/2027-seollal-sebaetdon-envelope-printable" target="_blank" rel="noopener noreferrer">Download the free envelope <span aria-hidden="true">↗</span></a>
+    </aside>
 
     <section class="gift" id="gift" aria-labelledby="giftTitle"></section>
   </section>
@@ -885,6 +900,16 @@
     $('bday').value = p.iso;
     render(p, {scroll:true, smooth:false});
   })();
+})();
+</script>
+<script>
+/* Seollal 2027 CTA — hides once Seollal (Sunday, 7 February 2027) has passed */
+(function(){
+  var b = document.getElementById('seollalCta');
+  if (!b) return;
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  if (Math.round((new Date(2027, 1, 7) - today) / 86400000) < 0) b.hidden = true;
 })();
 </script>
 </body>
