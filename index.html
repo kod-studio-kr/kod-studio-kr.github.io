@@ -638,6 +638,7 @@
       <a href="./index.html">배달앱 마진 계산기</a>
       <a href="./labor.html">인건비·주휴수당 계산기</a>
       <a href="./fees.html">배달 3사 수수료·정산일 한 장</a>
+      <a href="./seollal.html" id="seollalFootLink">KOD Studio · 2027 설날 세뱃돈 봉투·키트</a>
       <a href="./privacy.html">개인정보처리방침</a>
       <a href="./terms.html">이용약관·면책고지</a>
       <a href="./contact.html">문의</a>
@@ -993,6 +994,14 @@ if (typeof module !== 'undefined' && module.exports) {
 
   syncDeliveryDefault();
   compute();
+})();
+</script>
+<script>
+/* KOD Studio · 2027 설날(Seollal) 안내 링크 — 설날(2027-02-07) 이후 숨김 */
+(function(){
+  var a=document.getElementById('seollalFootLink'); if(!a) return;
+  var n=new Date(); var t=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+  if(Math.round((new Date(2027,1,7)-t)/86400000)<0) a.parentNode.removeChild(a);
 })();
 </script>
 

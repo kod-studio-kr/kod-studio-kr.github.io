@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>As Seen in Reels — Korean Heritage Apparel, Baby &amp; 2027 Sheep, Pastel Dino, 2027 Calendars &amp; Living Goods | KOD STUDIO · SEOUL — PARIS</title>
-<meta name="description" content="Shop today's Reels lookbook — seven Korean heritage pieces in Tee, Sweatshirt or Hoodie — plus the Baby &amp; 2027 Sheep collection of little lamb and little tiger baby bodysuits and cards, the Pastel Dino collection of pastel-crayon dinosaur baby bodysuits and bibs (DTG print) with the Baby Dino French embroidery pattern PDF bundle (Gumroad · Ctee), the 2027 Where to Go in Korea and Korean Seasonal Table calendars, the butterfly-knot cap and the Modern Korean Living collection — plus the KOD Studio illustrated e-books (the 5-book Korean Heritage ARCHIVE EDITION, 74 pages, and Before You Land in Korea) and four free web tools. Tap any item to open its official Zazzle, TeePublic, Gumroad, Payhip, Ko-fi, itch.io or Ctee page.">
+<meta name="description" content="Shop today's Reels lookbook — seven Korean heritage pieces in Tee, Sweatshirt or Hoodie — plus the Baby &amp; 2027 Sheep collection of little lamb and little tiger baby bodysuits and cards, the Pastel Dino collection of pastel-crayon dinosaur baby bodysuits and bibs (DTG print) with the Baby Dino French embroidery pattern PDF bundle (Gumroad · Ctee), the 2027 Where to Go in Korea and Korean Seasonal Table calendars, the butterfly-knot cap and the Modern Korean Living collection — plus the Seollal 2027 printables (a free Sebaetdon envelope and the $3.99 Seollal 2027 Kit), the KOD Studio illustrated e-books (the 5-book Korean Heritage ARCHIVE EDITION, 74 pages, and Before You Land in Korea) and four free web tools. Tap any item to open its official Zazzle, TeePublic, Gumroad, Payhip, Ko-fi, itch.io or Ctee page.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#f7f1e4">
 <meta name="p:domain_verify" content="147692333ddf5e0daa7d1b6b339ff3e9"/>
 <link rel="canonical" href="https://kod-studio-kr.github.io/shop.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="As Seen in Reels | KOD STUDIO">
-<meta property="og:description" content="New · Reels Lookbook Apparel in Tee, Sweatshirt or Hoodie, the Baby &amp; 2027 Sheep baby bodysuits and cards, the Pastel Dino pastel-crayon dinosaur baby bodysuits and bibs (DTG print) with the Baby Dino French embroidery pattern PDF bundle, the 2027 Korea calendars, the butterfly-knot cap and the Modern Korean Living collection — plus the KOD Studio e-books (Korean Heritage ARCHIVE EDITION · Before You Land in Korea) and four free web tools. Tap once to open the official Zazzle, TeePublic, Gumroad, Payhip, Ko-fi, itch.io or Ctee page.">
+<meta property="og:description" content="New · Reels Lookbook Apparel in Tee, Sweatshirt or Hoodie, the Baby &amp; 2027 Sheep baby bodysuits and cards, the Pastel Dino pastel-crayon dinosaur baby bodysuits and bibs (DTG print) with the Baby Dino French embroidery pattern PDF bundle, the 2027 Korea calendars, the butterfly-knot cap and the Modern Korean Living collection — the Seollal 2027 printables (a free Sebaetdon envelope · the $3.99 Seollal 2027 Kit), the KOD Studio e-books (Korean Heritage ARCHIVE EDITION · Before You Land in Korea) and four free web tools. Tap once to open the official Zazzle, TeePublic, Gumroad, Payhip, Ko-fi, itch.io or Ctee page.">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://kod-studio-kr.github.io/shop.html">
 <meta property="og:image" content="https://kod-studio-kr.github.io/assets/shop/01-pink-tiger-hoodie.jpg">
@@ -247,6 +247,25 @@
     .seollal-date{font-size:10.5px;letter-spacing:.1em}
   }
 
+  /* Seollal 2027 bridge banner + section (auto-hides with the ribbon after Sunday, February 7, 2027) */
+  .seollal-block[hidden]{display:none !important}
+  .seollal-bridge{
+    display:flex;flex-direction:column;gap:3px;margin:14px 14px 0;padding:14px 14px 13px;
+    border-radius:16px;border:1px solid rgba(185,134,59,.62);color:#f7edd9;
+    background:
+      radial-gradient(120% 190% at 85% -55%,rgba(207,90,30,.48),transparent 62%),
+      repeating-linear-gradient(92deg,rgba(255,244,224,.026) 0 2px,transparent 2px 7px),
+      linear-gradient(180deg,#2a2218,#1c1610);
+    box-shadow:0 6px 18px rgba(48,32,8,.18);transition:.15s ease;
+  }
+  .seollal-bridge:hover{filter:brightness(1.08)}
+  .seollal-bridge:active{transform:translateY(1px)}
+  .sb-k{font-size:9px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#e9c79a;line-height:1.4}
+  .sb-t{font-family:var(--serif);font-size:19px;line-height:1.2;font-weight:800;letter-spacing:-.01em;color:#fdf4e3}
+  .sb-t .kr{font-weight:600;font-size:.86em;color:#f3dcc0}
+  .sb-d{margin-top:2px;font-size:11px;line-height:1.5;color:#cfc0a8}
+  .sb-go{margin-top:7px;font-size:11.5px;font-weight:800;color:#ffe9cd;text-decoration:underline;text-decoration-color:rgba(226,124,62,.92);text-decoration-thickness:1px;text-underline-offset:2.5px}
+
   @media (min-width:481px){
     .page{margin-top:24px;margin-bottom:24px;min-height:calc(100vh - 48px);border-radius:22px}
     .page::before{border-radius:22px 22px 0 0}
@@ -269,7 +288,7 @@
   <!-- Seollal 2027 ribbon · auto-hides after Sunday, February 7, 2027 -->
   <aside class="seollal" id="seollalBanner" aria-label="Seollal 2027 — Sunday, February 7">
     <p class="seollal-date"><span>Seollal 2027 · Sunday, February 7</span><span class="seollal-d" id="seollalD" hidden></span></p>
-    <p class="seollal-line"><span class="seollal-lead">Year of the Sheep gifts &amp; illustrated guides —</span> <span class="seollal-links"><a href="#digital-books">Digital Books →</a><span class="seollal-sep" aria-hidden="true">·</span><a href="https://kod-studio-kr.github.io/zodiac.html#gift" target="_blank" rel="noopener">12 Zodiac Guide →</a></span></p>
+    <p class="seollal-line"><span class="seollal-lead">Year of the Sheep · Seollal 2027 —</span> <span class="seollal-links"><a href="https://kod-studio-kr.github.io/seollal.html">Free Envelope &amp; $3.99 Kit →</a><span class="seollal-sep" aria-hidden="true">·</span><a href="https://kod-studio-kr.github.io/zodiac.html#gift" target="_blank" rel="noopener">12 Zodiac Guide →</a></span></p>
   </aside>
 
   <section class="hero">
@@ -284,7 +303,7 @@
     </p>
     <h1>As Seen in Reels</h1>
     <p class="subt">Korean Heritage Apparel, Prints &amp; Living Goods</p>
-    <p class="intro">Shop the exact Korean folk art pieces from our Reels &amp; Shorts — starting with today's <strong>Reels lookbook</strong> in Tee, Sweatshirt or Hoodie, the new <strong>Baby &amp; 2027 Sheep</strong> little lamb &amp; little tiger baby bodysuits, the new <a href="#pastel-dino"><strong>Pastel Dino</strong></a> pastel-crayon dinosaur baby bodysuits &amp; bibs plus the matching <a href="#pastel-dino-family-tee"><strong>Family Tee</strong></a> adult t-shirts (front-only left-chest DTG print) with French embroidery pattern PDFs, the <strong>2027 Korea calendars</strong>, and the <strong>Modern Korean Living</strong> collection in mother-of-pearl, dancheong, kkotsal, jogakbo and bojagi. Also inside: the KOD Studio illustrated <a href="#digital-books"><strong>e-books</strong></a> — the 5-book <strong>ARCHIVE EDITION</strong> (74 pages) and <em>Before You Land in Korea</em> — and four <a href="#free-tools"><strong>free web tools</strong></a>. Tap any item below to open its official store page.</p>
+    <p class="intro">Shop the exact Korean folk art pieces from our Reels &amp; Shorts — starting with today's <strong>Reels lookbook</strong> in Tee, Sweatshirt or Hoodie, the new <a href="#seollal2027"><strong>Seollal 2027 printables</strong></a> (a free 세뱃돈 envelope and the $3.99 Seollal 2027 Kit), the new <strong>Baby &amp; 2027 Sheep</strong> little lamb &amp; little tiger baby bodysuits, the new <a href="#pastel-dino"><strong>Pastel Dino</strong></a> pastel-crayon dinosaur baby bodysuits &amp; bibs plus the matching <a href="#pastel-dino-family-tee"><strong>Family Tee</strong></a> adult t-shirts (front-only left-chest DTG print) with French embroidery pattern PDFs, the <strong>2027 Korea calendars</strong>, and the <strong>Modern Korean Living</strong> collection in mother-of-pearl, dancheong, kkotsal, jogakbo and bojagi. Also inside: the KOD Studio illustrated <a href="#digital-books"><strong>e-books</strong></a> — the 5-book <strong>ARCHIVE EDITION</strong> (74 pages) and <em>Before You Land in Korea</em> — and four <a href="#free-tools"><strong>free web tools</strong></a>. Tap any item below to open its official store page.</p>
 
     <p class="stores-label">ALL STORES</p>
     <nav class="stores" aria-label="All stores">
@@ -293,6 +312,61 @@
       <a class="store" href="https://kodstudiokr.gumroad.com" target="_blank" rel="noopener">Gumroad <span>kodstudiokr</span></a>
     </nav>
   </section>
+
+  <!-- Seollal 2027 · free envelope + $3.99 kit bridge (auto-hides after Sunday, February 7, 2027) -->
+  <div class="seollal-block" id="seollal2027">
+    <a class="seollal-bridge" href="https://kod-studio-kr.github.io/seollal.html" aria-label="Seollal 2027 — free sebaetdon envelope and the $3.99 Seollal 2027 Kit">
+      <span class="sb-k">Seollal 2027 · Sunday, 7 February · Year of the Sheep</span>
+      <b class="sb-t">Free <span class="kr">세뱃돈</span> envelope &amp; the $3.99 Seollal 2027 Kit</b>
+      <span class="sb-d">Print at home — 2 envelopes, 2 folding cards, 6 gift tags and a wall print, or start with the free envelope. No sign-up.</span>
+      <span class="sb-go">Open the Seollal 2027 page →</span>
+    </a>
+
+    <div class="sec-head">
+      <h2>Seollal 2027 · Lunar New Year Printables</h2>
+      <span>FREE + $3.99</span>
+    </div>
+    <p class="sec-sub">A free 세뱃돈 money envelope to print at home, and the full Seollal 2027 Kit — cards, gift tags and a wall print for Seollal on Sunday, 7 February 2027.</p>
+
+    <section class="grid" aria-label="Seollal 2027 — free Sebaetdon envelope and the Seollal 2027 printable kit">
+
+      <!-- S01 Free 2027 Sebaetdon envelope (itch.io) -->
+      <article class="card">
+        <a class="thumb" href="https://kodstudio.itch.io/2027-seollal-sebaetdon-envelope-printable" target="_blank" rel="noopener" aria-label="Free 2027 Seollal Sebaetdon Envelope — open itch.io download page">
+          <img src="assets/shop/seollal-2027-envelope.jpg" alt="Free printable 2027 Seollal money envelope in cream hanji paper with a small sheep motif, shown open next to a folded envelope" width="800" height="800" loading="lazy">
+          <span class="no">01</span>
+          <span class="badge">FREE</span>
+        </a>
+        <div class="body">
+          <h3 class="title">Free Sebaetdon Envelope</h3>
+          <p class="desc">2027 Year of the Sheep · A4 / US Letter · print at 100%</p>
+          <p class="price"><b>Free</b></p>
+          <div class="buys">
+            <a class="buy" href="https://kodstudio.itch.io/2027-seollal-sebaetdon-envelope-printable" target="_blank" rel="noopener"><span class="opt">Free download · no sign-up</span><span class="val">itch.io ↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- S02 Seollal 2027 Kit (Gumroad) -->
+      <article class="card">
+        <a class="thumb" href="https://kodstudiokr.gumroad.com/l/seollal-2027-kit" target="_blank" rel="noopener" aria-label="Seollal 2027 Kit — open Gumroad product page">
+          <img src="assets/shop/seollal-2027-kit.jpg" alt="Seollal 2027 Kit cover — two money envelopes, two folding cards, six gift tags and a wall print in indigo, jade and ochre on hanji cream" width="800" height="800" loading="lazy">
+          <span class="no">02</span>
+          <span class="badge">KIT · $3.99</span>
+        </a>
+        <div class="body">
+          <h3 class="title">Seollal 2027 Kit</h3>
+          <p class="desc">2 envelopes · 2 cards · 6 gift tags · wall print · PDF + PNG</p>
+          <p class="price"><b>$3.99</b><s>$5.99</s></p>
+          <div class="buys">
+            <a class="buy" href="https://kodstudiokr.gumroad.com/l/seollal-2027-kit" target="_blank" rel="noopener"><span class="opt">Launch price · instant download</span><span class="val">$3.99 · Gumroad ↗</span></a>
+            <a class="buy ghost" href="https://kod-studio-kr.github.io/seollal.html" target="_blank" rel="noopener"><span class="opt">What's inside both</span><span class="val">seollal.html ↗</span></a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </div>
 
   <div class="sec-head">
     <h2>New · Reels Lookbook Apparel</h2>
@@ -1934,19 +2008,20 @@
   <footer class="foot">
     <p class="foot-brand">KOD STUDIO · SEOUL — PARIS</p>
     <p>Tapping a button opens that item on Zazzle, TeePublic, Gumroad, Payhip, Ko-fi, itch.io or Ctee in a new tab; payment and shipping are handled by each store. Free web tools open on kod-studio-kr.github.io.</p>
-    <p>Prices: new lookbook, 2027 calendar and hat cards show Zazzle list prices (USD) as published Dec 23–24, 2026; baby &amp; 2027 sheep cards show the Zazzle sale price checked Dec 25, 2026 (list price struck through); lookbook film links show the Zazzle &amp; TeePublic sale price checked Dec 25, 2026; earlier picks show the sale price checked Dec 22, 2026; pastel dino bodysuit &amp; bib cards show the Zazzle sale price checked Dec 27, 2026; the Baby Dino embroidery pattern PDF cards show Gumroad ($12.99) and Ctee (₩12,900) list prices checked Dec 27, 2026. The e-book cards show list prices checked Dec 30, 2026: Korean Heritage in Five Books — ARCHIVE EDITION (5 books, 74 pages) $19.99 and Before You Land in Korea (12 pages) $4.99; Ctee prices ₩19,000 and ₩5,900. Zazzle promotions may lower the checkout price.</p>
+    <p>Prices: new lookbook, 2027 calendar and hat cards show Zazzle list prices (USD) as published Dec 23–24, 2026; baby &amp; 2027 sheep cards show the Zazzle sale price checked Dec 25, 2026 (list price struck through); lookbook film links show the Zazzle &amp; TeePublic sale price checked Dec 25, 2026; earlier picks show the sale price checked Dec 22, 2026; pastel dino bodysuit &amp; bib cards show the Zazzle sale price checked Dec 27, 2026; the Baby Dino embroidery pattern PDF cards show Gumroad ($12.99) and Ctee (₩12,900) list prices checked Dec 27, 2026. The e-book cards show list prices checked Dec 30, 2026: Korean Heritage in Five Books — ARCHIVE EDITION (5 books, 74 pages) $19.99 and Before You Land in Korea (12 pages) $4.99; Ctee prices ₩19,000 and ₩5,900. The Seollal 2027 cards show Gumroad's launch price $3.99 (regular $5.99 struck through) and the free Sebaetdon envelope is a free itch.io download, both checked Jan 2, 2027. Zazzle promotions may lower the checkout price.</p>
     <p class="ai">Every piece is art-directed by a human and made with digital &amp; AI tools. · Designed in Seoul</p>
   </footer>
 
 </div>
 <script>
-/* Seollal 2027 ribbon — live D-day badge; hides the ribbon after Sunday, February 7, 2027 */
+/* Seollal 2027 ribbon — live D-day badge; hides the ribbon and Seollal block after Sunday, February 7, 2027 */
 (function(){
   var b=document.getElementById('seollalBanner'); if(!b) return;
   var d=document.getElementById('seollalD');
+  var blk=document.getElementById('seollal2027');
   var now=new Date(); var today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
   var n=Math.round((new Date(2027,1,7)-today)/86400000);
-  if(n<0){ b.hidden=true; return; }
+  if(n<0){ b.hidden=true; if(blk) blk.hidden=true; return; }
   if(d){ d.textContent=n===0?'Today!':'D-'+n; d.hidden=false; }
 })();
 </script>
